@@ -16,6 +16,8 @@ concurrency:
 jobs:
   packages:
     runs-on: ubuntu-latest
+    # Publishing and doc deploy need Wellhub secrets; skip them on forks.
+    if: github.repository == 'gympass/yoga'
     permissions:
       id-token: write
       contents: write
@@ -51,6 +53,8 @@ jobs:
 
   doc:
     runs-on: ubuntu-latest
+    # Publishing and doc deploy need Wellhub secrets; skip them on forks.
+    if: github.repository == 'gympass/yoga'
     needs: [packages]
     permissions:
       id-token: write

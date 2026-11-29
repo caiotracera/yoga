@@ -29,7 +29,7 @@ yarn new MyComponent [--web|--native]   # scaffold a component (see below)
 yarn commit                     # commitizen conventional commit
 ```
 
-CI (`.github/workflows/main.yml`) runs `yarn lint:all`, `yarn test:coverage`, SonarCloud, then `yarn build`. Husky runs lint-staged on pre-commit and `yarn test` on pre-push.
+CI (`.github/workflows/main.yml`) runs `yarn lint:all`, `yarn test:coverage`, then `yarn build`. Husky runs lint-staged on pre-commit and `yarn test` on pre-push.
 
 ## Packages and dependency flow
 
