@@ -8,7 +8,7 @@ Yoga is a React and React Native design system, maintained here as an unofficial
 
 - `origin` is `caiotracera/yoga`. Open PRs there (`gh pr create --repo caiotracera/yoga`), never against `gympass/yoga`.
 - `upstream` is `gympass/yoga`. Upstream changes come in through merges of `upstream/master`.
-- The default branch is `master`.
+- The default branch is `main`.
 
 ## Setup
 

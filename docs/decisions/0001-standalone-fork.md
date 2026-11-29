@@ -13,7 +13,7 @@ The upstream repository is still active and keeps shipping changes that are usef
 
 The fork is its own project and does not send pull requests to `gympass/yoga`.
 
-- `master` on `caiotracera/yoga` is the release line. All pull requests target this repository.
+- `main` on `caiotracera/yoga` is the release line. All pull requests target this repository.
 - The `upstream` remote stays configured, and `upstream/master` is merged in from time to time.
 - The packages move to an npm scope owned by this fork, the Gympass and Wellhub branding is removed, and the README states that this is an unofficial fork.
 
