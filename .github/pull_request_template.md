@@ -1,5 +1,3 @@
-[![JIRA Issue](https://img.shields.io/badge/issue-JIRA-blue.svg)](https://gympass.atlassian.net/browse/)
-
 <!--
 Please consider using title EMOJIS in the PR title to favor visualisation
 PR Title Pattern: ${CLASSIFICATION EMOJI} ${PULL REQUEST TITLE}
@@ -42,7 +40,7 @@ creating the PR.-->
 
 ## Checklist: 🔍
 
-- [ ] My code follows the contribution guide of this project [Contributing Guide](https://github.com/Gympass/yoga/blob/master/CONTRIBUTING.md)
+- [ ] My code follows the contribution guide of this project [Contributing Guide](https://github.com/caiotracera/yoga/blob/main/CONTRIBUTING.md)
 - [ ] Layout matches design prototype: [FIGMA](https://figma.com/file/YOUR_LINK)
 - [ ] I have performed a self-review of my own code
 - [ ] I have commented my code, particularly in hard-to-understand areas

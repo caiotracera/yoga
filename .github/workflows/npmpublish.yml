@@ -1,11 +1,8 @@
-name: Yoga - Gympass Design System
+name: Release
 
+# Disabled: the fork has no npm scope, publish token or docs deploy target yet.
+# To turn it back on, restore the push trigger (main, alpha, beta) and drop the `if: false` below.
 on:
-  push:
-    branches:
-      - master
-      - alpha
-      - beta
   workflow_dispatch:
 
 # Never publish twice at the same time, and never cancel a publish that is running.
@@ -15,6 +12,7 @@ concurrency:
 
 jobs:
   packages:
+    if: false
     runs-on: ubuntu-latest
     permissions:
       id-token: write
@@ -60,7 +58,7 @@ jobs:
       - name: Configure CI Git User
         run: |
           git remote set-url origin https://x-access-token:${{ secrets.GYMPASS_YOGA_DEPLOY_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git
-          git checkout master
+          git checkout main
           git config --global user.email yoga@gympass.com
           git config --global user.name Yoga
         env:
@@ -80,9 +78,3 @@ jobs:
       - name: Deploy
         run: |
           yarn deploy:doc
-      - name: Google Chat Notify
-        run: |
-          GOOGLE_CHATS_WEBHOOK_URL=${GOOGLE_CHATS_WEBHOOK_URL}
-          node ./scripts/notify.js
-        env:
-          GOOGLE_CHATS_WEBHOOK_URL: ${{ secrets.GOOGLE_CHATS_WEBHOOK_URL }}
