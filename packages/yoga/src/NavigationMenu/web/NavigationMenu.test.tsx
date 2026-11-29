@@ -64,8 +64,7 @@ describe('<NavigationMenu />', () => {
 
       const { container } = render(
         <ThemeProvider>
-          <NavigationMenu
-          >
+          <NavigationMenu>
             <NavigationMenu.Header>
               <NavigationMenu.Menu
                 avatar={<AvatarCircle />}
@@ -76,6 +75,7 @@ describe('<NavigationMenu />', () => {
 
             <NavigationMenu.Items>
               {itemGroups.map((group, index) => (
+                // eslint-disable-next-line react/no-array-index-key -- static fixture, never reordered
                 <NavigationMenu.ItemsGroup key={index}>
                   {group.map(item => (
                     <NavigationMenu.Item
