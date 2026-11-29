@@ -11,6 +11,7 @@ module.exports = {
     '!<rootDir>/packages/**/*.test.{js,jsx,ts,tsx}',
     '!<rootDir>/packages/**/babel.config.js',
     '!<rootDir>/**/node_modules/**',
+    '!<rootDir>/packages/**/dist/**',
     '!<rootDir>/packages/labnative/**',
     '!<rootDir>/packages/doc/**',
   ],

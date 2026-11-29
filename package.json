@@ -33,6 +33,7 @@
     "new": "node ./scripts/cli/index.js"
   },
   "private": true,
+  "packageManager": "yarn@1.22.22",
   "devDependencies": {
     "@babel/cli": "^7.8.4",
     "@babel/core": "^7.8.4",
