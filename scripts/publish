@@ -5,7 +5,7 @@ echo "on branch $BRANCH"
 
 set -e
 
-if [[ $BRANCH == "master" ]];
+if [[ $BRANCH == "main" ]];
 then
   # lerna pushes the release commit and tags before publishing to npm, so a failed publish leaves
   # versions that exist in git but not on npm. Publish those first (no-op when nothing is pending).

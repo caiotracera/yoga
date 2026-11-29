@@ -8,6 +8,7 @@ module.exports = {
   testEnvironment: 'jsdom',
   setupFilesAfterEnv: ['<rootDir>/jest/setup/web.js'],
   displayName: 'web',
+  testPathIgnorePatterns: ['/node_modules/', '/dist/'],
   moduleNameMapper: {
     '\\.svg$': '<rootDir>/jest/mock/svg.js',
     '\\.css$': '<rootDir>/jest/mock/file.js',

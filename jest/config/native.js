@@ -7,6 +7,7 @@ module.exports = {
   ],
   transform: { '^.+\\.jsx?$': 'babel-jest' },
   displayName: 'native',
+  testPathIgnorePatterns: ['/node_modules/', '/dist/'],
   preset: 'react-native',
   setupFilesAfterEnv: ['<rootDir>/jest/setup/native.js'],
   moduleDirectories: [

@@ -11,7 +11,7 @@
       "conventionalCommits": true,
       "createRelease": "github",
       "message": "chore(release): :tada: :rocket: [skip ci]",
-      "allowBranch": ["master", "alpha", "beta"]
+      "allowBranch": ["main", "alpha", "beta"]
     }
   }
 }
