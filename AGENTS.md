@@ -65,8 +65,15 @@ Prefer the scoped test commands. Jest picks the project from the path: files und
 
 Update snapshots only when the visual change is intended, and say so in the PR.
 
+## Decisions
+
+Architecture and process decisions live in `docs/decisions/` as numbered records (`NNNN-short-title.md`, with Status, Date, Context, Decision and Consequences). Read them before proposing a change in those areas.
+
+- A new decision gets a new record with the next number.
+- Once accepted, a record is not rewritten. To change a decision, add a new record and set the old one's status to `superseded by NNNN`.
+
 ## Commits, PRs and releases
 
-- Conventional Commits, through commitizen (`yarn commit`). Lerna derives each package's version bump from the commit types, so pick `fix`, `feat` or a breaking change on purpose.
+- Conventional Commits, through commitizen (`yarn commit`). The commit body explains why the change was made, not only what changed. Lerna derives each package's version bump from the commit types, so pick `fix`, `feat` or a breaking change on purpose.
 - Never hand-edit `version` fields or `CHANGELOG.md`. The release job writes them.
 - PRs follow `.github/pull_request_template.md`. Mark the platforms touched (web, mobile) and add before/after screenshots for visual changes.
