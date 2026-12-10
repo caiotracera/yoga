@@ -11,10 +11,6 @@
   "license": "MIT",
   "main": "src/index.ts",
   "types": "src/index.ts",
-  "publishConfig": {
-    "access": "public",
-    "directory": "dist"
-  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/gympass/yoga.git"
@@ -27,8 +23,7 @@
     "build:native": "tsup src/**/*.svg --outDir dist/cjs/svg --format=cjs -- native",
     "postbuild": "yarn build:types && yarn build:types:native",
     "build:types": "node ../../scripts/generate-d-ts.js src/index.ts",
-    "build:types:native": "yarn build:types --native",
-    "prepublishOnly": "node ../../scripts/prepublish.js"
+    "build:types:native": "yarn build:types --native"
   },
   "peerDependencies": {
     "react": ">=16",
