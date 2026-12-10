@@ -196,30 +196,19 @@ $ yarn test:native /path/to/your/component
 
 ### 4. Commits
 
-Make clear and descriptive commits. This project follows the conventional-commit pattern and, to help you with it, we use [commitizen](http://commitizen.github.io/cz-cli/). So, everytime you want to commit some change, please use:
+Make clear and descriptive commits following the [Conventional Commits](https://www.conventionalcommits.org/) specification (for example, `feat: add new button variant` or `fix: resolve icon alignment`).
+
+Before pushing your changes, make sure linting and tests pass locally:
 
 ```bash
-$ yarn commit
+$ yarn lint:all
+$ yarn test
 ```
 
 Push your changes to your fork:
 
 ```bash
 $ git push origin branch-name
-```
-
-Also, we have two hooks inside Yoga repo.
-
-For run eslint:
-
-```bash
-$ pre-commit
-```
-
-For run test:
-
-```bash
-$ pre-push
 ```
 
 ### 5. Pull Requests
