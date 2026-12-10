@@ -16,15 +16,10 @@
     "build:types": "tsup --outDir dist/typings --dts-only",
     "build:cjs": "tsup --outDir dist/cjs --format=cjs",
     "build:esm": "tsup --format=esm --legacy-output",
-    "prebuild": "rm -rf ./dist",
-    "prepublishOnly": "node ../../scripts/prepublish.js"
+    "prebuild": "rm -rf ./dist"
   },
   "dependencies": {
     "@gympass/yoga-common": "^1.4.2"
-  },
-  "publishConfig": {
-    "access": "public",
-    "directory": "dist"
   },
   "repository": {
     "type": "git",

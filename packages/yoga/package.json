@@ -12,8 +12,7 @@
     "build:esm": "tsup src src/**/web !src/**/*.md !src/Fonts !**/*.test.jsx.snap !**/*.test.tsx.snap --format=esm --legacy-output",
     "build:native": "tsup src src/**/native !src/**/*.md !src/Fonts !**/*.test.jsx.snap !**/*.test.tsx.snap --outDir dist/cjs --format=cjs",
     "prebuild": "rm -rf ./dist",
-    "postbuild": "cp -r ./src/Fonts ./dist/fonts",
-    "prepublishOnly": "node ../../scripts/prepublish.js --rn"
+    "postbuild": "cp -r ./src/Fonts ./dist/fonts"
   },
   "keywords": [
     "Gympass",
@@ -24,10 +23,6 @@
   ],
   "homepage": "https://github.com/gympass/yoga#readme",
   "license": "MIT",
-  "publishConfig": {
-    "access": "public",
-    "directory": "dist"
-  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/gympass/yoga.git"

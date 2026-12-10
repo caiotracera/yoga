@@ -49,15 +49,12 @@
     "@pmmmwh/react-refresh-webpack-plugin": "^0.2.0",
     "babel-preset-gatsby": "^0.3.1",
     "gatsby-plugin-remove-trailing-slashes": "^2.1.7",
-    "gh-pages": "^2.1.1",
     "prettier": "1.18.2"
   },
   "scripts": {
     "prebuild": "gatsby clean",
     "build": "NODE_OPTIONS=--openssl-legacy-provider gatsby build --prefix-paths",
     "dev": "NODE_OPTIONS=--openssl-legacy-provider gatsby develop -o",
-    "serve": "gatsby serve",
-    "deploy": "gh-pages -d public"
-  },
-  "gitHead": "14873124d2c36e250c9fe2a5e9601b0f2c5efda1"
+    "serve": "gatsby serve"
+  }
 }

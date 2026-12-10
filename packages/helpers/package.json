@@ -13,10 +13,6 @@
   "license": "MIT",
   "main": "src/index.ts",
   "types": "src/index.ts",
-  "publishConfig": {
-    "access": "public",
-    "directory": "dist"
-  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/gympass/yoga.git"
@@ -27,7 +23,6 @@
     "build:esm": "tsup src !src/types.ts --format=esm --legacy-output",
     "build:types": "tsup --outDir dist/typings --dts-only",
     "prebuild": "rm -rf ./dist",
-    "prepublishOnly": "node ../../scripts/prepublish.js",
     "test": "NODE_ENV=test jest --config=../../jest/config/helpers.js"
   },
   "bugs": {

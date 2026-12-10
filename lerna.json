@@ -2,16 +2,5 @@
   "$schema": "node_modules/lerna/schemas/lerna-schema.json",
   "version": "independent",
   "npmClient": "yarn",
-  "ignoreChanges": ["**/*.test.jsx", "**/*.md"],
-  "command": {
-    "publish": {
-      "conventionalCommits": true
-    },
-    "version": {
-      "conventionalCommits": true,
-      "createRelease": "github",
-      "message": "chore(release): :tada: :rocket: [skip ci]",
-      "allowBranch": ["master", "alpha", "beta"]
-    }
-  }
+  "ignoreChanges": ["**/*.test.jsx", "**/*.md"]
 }
