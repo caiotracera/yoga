@@ -4,5 +4,6 @@ module.exports = {
     '<rootDir>/packages/system/**/*.test.ts',
   ],
   displayName: 'system',
+  testPathIgnorePatterns: ['/node_modules/', '/dist/'],
   rootDir: '../../',
 };
