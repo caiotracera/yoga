@@ -33,12 +33,15 @@ node -v
 
 ### 3. Yarn and dependencies
 
-Enable Corepack so Yarn resolves automatically, then install dependencies with lifecycle scripts disabled:
+The root [`package.json`](package.json) declares `packageManager` so Corepack resolves Yarn `1.22.x` automatically. Enable Corepack, verify Yarn resolves, and install dependencies with lifecycle scripts disabled:
 
 ```bash
 corepack enable
+yarn -v
 yarn --ignore-scripts
 ```
+
+> If you manage Node.js with `asdf`, run `asdf reshim nodejs` after `corepack enable` so the `yarn` shim picks up the Node version pinned in [`.nvmrc`](.nvmrc).
 
 Dependencies are installed with `--ignore-scripts` to avoid running third-party lifecycle scripts by default. If you plan to run or build the local Gatsby documentation site (`packages/doc`), rebuild `sharp` afterward so Gatsby can load its native image binary:
 
