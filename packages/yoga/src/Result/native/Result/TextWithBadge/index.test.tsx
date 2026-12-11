@@ -1,3 +1,6 @@
+// Jest's Babel preset uses the classic JSX runtime, so React must be in scope;
+// tsc uses react-jsx and flags it as unused.
+// @ts-expect-error TS6133
 import React from 'react';
 import { render } from '@testing-library/react-native';
 import { WellhubIcon } from '@gympass/yoga-icons';
