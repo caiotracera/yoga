@@ -1,4 +1,3 @@
-import 'proxy-polyfill';
 import tokens from '@gympass/yoga-tokens';
 
 import theme from '../../theme';
