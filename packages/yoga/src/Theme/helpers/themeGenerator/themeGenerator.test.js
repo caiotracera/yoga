@@ -9,7 +9,7 @@ describe('given theme generator:createTheme()', () => {
       },
     }));
 
-    expect(typeof generatedTheme === 'function');
+    expect(typeof generatedTheme).toBe('function');
     expect(generatedTheme(tokens.default)).toEqual({
       colors: {
         primary: '#231B22',
