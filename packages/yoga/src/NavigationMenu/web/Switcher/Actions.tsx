@@ -1,9 +1,12 @@
 import React from 'react';
-import { Menu as YogaMenu } from '@gympass/yoga';
 import { MenuMore } from '@gympass/yoga-icons';
 import styled, { css } from 'styled-components';
 
 import Icon from '../../../Icon';
+import Menu from '../../../Menu/web/Menu';
+import MenuAction from '../../../Menu/web/MenuAction';
+import MenuItem from '../../../Menu/web/MenuItem';
+import MenuList from '../../../Menu/web/MenuList';
 
 const StyledAction = styled.div<React.PropsWithChildren>`
   ${({
@@ -55,25 +58,23 @@ function Actions({ actions, sideOffset, zIndex }: ActionsProps) {
   }
 
   return (
-    <YogaMenu onMouseHover={false}>
-      <YogaMenu.Action>
+    <Menu onMouseHover={false}>
+      <MenuAction>
         <StyledAction>
           <Icon as={MenuMore} size="medium" />
         </StyledAction>
-      </YogaMenu.Action>
+      </MenuAction>
 
-      <YogaMenu.List
-        side="right"
-        sideOffset={sideOffset}
-        zIndex={`${zIndex ?? 2}`}
-      >
+      {/* ponytail: MenuList is untyped JS (props inferred as {}); type it with JSDoc/TS when Menu migrates. */}
+      {/* @ts-expect-error */}
+      <MenuList side="right" sideOffset={sideOffset} zIndex={`${zIndex ?? 2}`}>
         {actions.map(({ id, label, onClick }) => (
-          <YogaMenu.Item key={id} onClick={onClick}>
+          <MenuItem key={id} onClick={onClick}>
             {label}
-          </YogaMenu.Item>
+          </MenuItem>
         ))}
-      </YogaMenu.List>
-    </YogaMenu>
+      </MenuList>
+    </Menu>
   );
 }
 
