@@ -4,6 +4,10 @@ module.exports = {
     '<rootDir>/packages/**/web/**/*.test.jsx',
     '<rootDir>/packages/**/web/**/*.test.ts',
     '<rootDir>/packages/**/web/**/*.test.tsx',
+    '<rootDir>/packages/yoga/**/*.test.js',
+    '<rootDir>/packages/yoga/**/*.test.jsx',
+    '<rootDir>/packages/yoga/**/*.test.ts',
+    '<rootDir>/packages/yoga/**/*.test.tsx',
   ],
   testEnvironment: 'jsdom',
   setupFilesAfterEnv: ['<rootDir>/jest/setup/web.js'],
@@ -12,6 +16,6 @@ module.exports = {
     '\\.svg$': '<rootDir>/jest/mock/svg.js',
     '\\.css$': '<rootDir>/jest/mock/file.js',
   },
-  testPathIgnorePatterns: ['/node_modules/', '/dist/'],
+  testPathIgnorePatterns: ['/node_modules/', '/dist/', '/native/'],
   rootDir: '../../',
 };
