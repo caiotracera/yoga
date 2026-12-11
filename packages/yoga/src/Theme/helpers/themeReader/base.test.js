@@ -1,13 +1,6 @@
-import ProxyPolyfillBuilder from 'proxy-polyfill/src/proxy';
-
 import theme from './index';
 
 describe('themeReader - base specs', () => {
-  beforeAll(() => {
-    // Tests should ran using the polyfill.
-    global.Proxy = ProxyPolyfillBuilder();
-  });
-
   it('should return a function', () => {
     expect(theme).toBeInstanceOf(Function);
   });
