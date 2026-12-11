@@ -1,11 +1,11 @@
-import React, { ReactNode } from 'react';
+import React from 'react';
 
 import Badge from '../../Badge';
 
 import { StyledBoxContainer, StyledText } from './styles';
 
 interface TextWithBadgeProps {
-  badgeIcon: ReactNode;
+  badgeIcon: React.ReactNode;
   title: string;
 }
 

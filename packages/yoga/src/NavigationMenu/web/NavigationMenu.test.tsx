@@ -64,8 +64,7 @@ describe('<NavigationMenu />', () => {
 
       const { container } = render(
         <ThemeProvider>
-          <NavigationMenu
-          >
+          <NavigationMenu zIndex={1}>
             <NavigationMenu.Header>
               <NavigationMenu.Menu
                 avatar={<AvatarCircle />}
@@ -110,7 +109,7 @@ describe('<NavigationMenu />', () => {
             </NavigationMenu.Footer>
           </NavigationMenu>
 
-          <NavigationMenu.BottomItems>
+          <NavigationMenu.BottomItems zIndex={2}>
             {bottomItems.map(({ active, icon, label, wrapper }) => (
               <NavigationMenu.BottomItem
                 key={label}
@@ -130,7 +129,7 @@ describe('<NavigationMenu />', () => {
     it('should match NavigationMenu.Menu with an action', () => {
       const { container } = render(
         <ThemeProvider>
-          <NavigationMenu responsive={false}>
+          <NavigationMenu responsive={false} zIndex={1}>
             <NavigationMenu.Header>
               <NavigationMenu.Menu
                 avatar={<AvatarCircle />}
@@ -162,7 +161,7 @@ describe('<NavigationMenu />', () => {
 
       const { container } = render(
         <ThemeProvider>
-          <NavigationMenu responsive={false}>
+          <NavigationMenu responsive={false} zIndex={1}>
             <NavigationMenu.Footer>
               <NavigationMenu.Switcher
                 actions={actions}

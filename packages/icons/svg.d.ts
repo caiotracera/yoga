@@ -1,4 +1,4 @@
 declare module '*.svg' {
-  const module: unknown;
+  const module: any;
   export default module;
 }
